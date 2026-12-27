@@ -11,4 +11,32 @@
 
     <artifactId>icom</artifactId>
 
+    <dependencies>
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter-api</artifactId>
+            <version>6.1.3</version>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter-engine</artifactId>
+            <version>6.1.3</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>3.5.2</version>
+                <configuration>
+                    <argLine>--add-reads eu.fabianfranz.amateur.radio.parsers.icom=org.junit.jupiter.api --add-opens eu.fabianfranz.amateur.radio.parsers.icom/eu.fabianfranz.amateur.radio.parsers.icom=org.junit.platform.commons</argLine>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+
 </project>
