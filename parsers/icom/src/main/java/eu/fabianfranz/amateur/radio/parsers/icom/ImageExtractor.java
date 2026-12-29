@@ -42,7 +42,7 @@ import static java.nio.charset.StandardCharsets.US_ASCII;
  */
 public class ImageExtractor {
 
-    public static void main(String[] args) throws IOException {
+    static void main(String[] args) throws IOException {
         Path inputDir = args.length > 0 ? Paths.get(args[0]) : Paths.get(".");
         Path outputDir = args.length > 1 ? Paths.get(args[1]) : inputDir.resolve("extracted");
         Files.createDirectories(outputDir);
