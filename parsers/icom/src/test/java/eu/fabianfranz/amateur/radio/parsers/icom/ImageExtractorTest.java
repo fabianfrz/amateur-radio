@@ -15,8 +15,8 @@ class ImageExtractorTest {
     @TempDir
     private Path tempDir;
 
-    ImageExtractor.Metadata metadata;
-    BufferedImage image;
+    private ImageExtractor.Metadata metadata;
+    private BufferedImage image;
 
     @Test
     void testIt() throws IOException {
