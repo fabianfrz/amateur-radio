@@ -12,6 +12,33 @@
         <module>parsers</module>
     </modules>
 
+    <developers>
+        <developer>
+            <id>fabianfrz</id>
+            <name>Fabian Franz BSc.</name>
+            <email>franz.fabian.94@gmail.com</email>
+            <timezone>Europe/Vienna</timezone>
+            <url>https://fabian-franz.eu/</url>
+            <roles>
+                <role>Owner</role>
+            </roles>
+        </developer>
+    </developers>
+
+    <scm>
+        <url>https://github.com/fabianfrz/amateur-radio</url>
+    </scm>
+
+    <inceptionYear>2026</inceptionYear>
+
+    <licenses>
+        <license>
+            <name>BSD 2-Clause "Simplified" License</name>
+            <url>https://opensource.org/license/BSD-2-Clause</url>
+            <distribution>repo</distribution>
+        </license>
+    </licenses>
+
     <properties>
         <maven.compiler.source>25</maven.compiler.source>
         <maven.compiler.target>25</maven.compiler.target>
